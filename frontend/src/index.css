@@ -1,0 +1,26 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body { @apply bg-slate-50 text-slate-800 antialiased; font-family: Manrope, ui-sans-serif, system-ui, sans-serif; }
+  :focus-visible { @apply outline-2 outline-offset-2 outline-brand-600; }
+}
+
+@layer components {
+  .card { @apply bg-white rounded-xl border border-slate-200; }
+  .btn { @apply inline-flex items-center justify-center gap-2 rounded-lg px-4 py-2.5 text-sm font-semibold transition-colors disabled:opacity-50 disabled:cursor-not-allowed; }
+  .btn-primary { @apply btn bg-brand-600 text-white hover:bg-brand-700; }
+  .btn-secondary { @apply btn bg-white text-slate-700 border border-slate-300 hover:bg-slate-50; }
+  .input { @apply w-full rounded-lg border border-slate-300 bg-white px-3 py-2.5 text-sm placeholder:text-slate-400 focus:border-brand-600 focus:outline-none focus:ring-2 focus:ring-brand-100; }
+  .label { @apply mb-1.5 block text-sm font-semibold text-slate-700; }
+  .md h1, .md h2, .md h3 { @apply font-bold text-ink mt-5 mb-2; }
+  .md h1 { @apply text-xl; } .md h2 { @apply text-lg; } .md h3 { @apply text-base; }
+  .md p { @apply my-2 leading-relaxed; }
+  .md ul { @apply my-2 list-disc pl-5 space-y-1; }
+  .md ol { @apply my-2 list-decimal pl-5 space-y-1; }
+  .md strong { @apply font-semibold text-ink; }
+  .md code { @apply rounded bg-slate-100 px-1 py-0.5 text-[0.85em]; }
+}
+
+@media (prefers-reduced-motion: reduce) { * { animation: none !important; transition: none !important; } }

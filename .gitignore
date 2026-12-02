@@ -7,4 +7,3 @@ backend/data/*.db
 backend/data/uploads/*
 !backend/data/uploads/.gitkeep
 .env.*
-!.env.example
